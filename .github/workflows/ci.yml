@@ -1,0 +1,25 @@
+name: ci
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ophalen
+        uses: actions/checkout@v4
+
+      - name: installeren
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Tests uitvoeren
+        run: npm test

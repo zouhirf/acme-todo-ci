@@ -13,5 +13,5 @@ test('een todo kan afgewerkt worden', () => {
   const store = createStore();
   const todo = store.add({ title: 'les geven' });
   store.complete(todo.id);
-  assert.strictEqual(store.list()[0].status, 'KLAAR');
+  assert.strictEqual(store.list()[0].status, 'DONE');
 });

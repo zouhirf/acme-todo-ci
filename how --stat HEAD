@@ -1,0 +1,8 @@
+[33mcommit d89e0cfcff500d1686de907939d9f7bba09f6a0a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfailing[m[33m, [m[1;31morigin/failing[m[33m)[m
+Author: zouhir <zouhir.fetah@student.ap.be>
+Date:   Mon Nov 30 15:10:40 2026 +0100
+
+    status heet nu KLAAR
+
+ test/todos.test.js | 2 [32m+[m[31m-[m
+ 1 file changed, 1 insertion(+), 1 deletion(-)
